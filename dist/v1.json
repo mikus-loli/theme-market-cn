@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-26T21:51:43.544Z",
+  "updated_at": "2026-12-29T07:10:28.656Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -39,12 +39,12 @@
       "name": "Komari Animal Island",
       "short": "AnimalIsland",
       "description": "使用 Animal Island UI 构建的温暖游戏风简单的 Komari 监控主题。",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "author": "JeraldMaster",
       "url": "https://github.com/imbigbomb/komari-animal-island",
       "preview": "https://komari-market.mikus.ink/resources/AnimalIsland-preview.png",
-      "download": "https://komari-market.mikus.ink/resources/AnimalIsland-1.0.6.zip",
-      "sha256": "ec4b71cb8679e69919f1653f5ed8803881738e243b931cb6b38c6e8d0b749c13"
+      "download": "https://komari-market.mikus.ink/resources/AnimalIsland-1.0.7.zip",
+      "sha256": "5dc71cc52c573e153ca81068d3251676c279c085266c50195aa135c1c79ef1c3"
     },
     {
       "name": "镜界 · Aperture",
@@ -299,12 +299,12 @@
       "name": "Komari Glassmorphism",
       "short": "Glassmorphism",
       "description": "A Glassmorphism theme for Komari",
-      "version": "3.5.0",
+      "version": "3.5.1",
       "author": "sanrokamlan",
       "url": "https://github.com/sanrokamlan-prog/komari-theme-Glassmorphism",
       "preview": "https://komari-market.mikus.ink/resources/Glassmorphism-preview.png",
-      "download": "https://komari-market.mikus.ink/resources/Glassmorphism-3.5.0.zip",
-      "sha256": "5ab8ddf9baf620545f39e3670882e8aaf7db5a4c88a324b1a45cfbcd36b59e1d"
+      "download": "https://komari-market.mikus.ink/resources/Glassmorphism-3.5.1.zip",
+      "sha256": "4d437fcd62ac62c90ee58974297ffce34ade2519da97eaa02c04f26884a79a40"
     },
     {
       "name": "Komari Glassmorphism Plus",
@@ -404,6 +404,17 @@
       "preview": "https://komari-market.mikus.ink/resources/ink-preview.png",
       "download": "https://komari-market.mikus.ink/resources/ink-0.6.14.zip",
       "sha256": "9703c7d84a5501b0731affad1e9babc608ea4b20a15e54dcecbd8ece11c85ebd"
+    },
+    {
+      "name": "水墨风Endfield",
+      "short": "InkEndfield",
+      "description": "水墨风Endfield · 水墨世界地图、地区筛选、延迟和丢包趋势、人民币月付汇总。支持 9 位干员的动态演出及浅色、护眼、水墨三种模式。",
+      "version": "4.1.0",
+      "author": "BloodYi",
+      "url": "https://github.com/BloodYi/Komari-Theme-InkEndfield",
+      "preview": "https://komari-market.mikus.ink/resources/InkEndfield-preview.png",
+      "download": "https://komari-market.mikus.ink/resources/InkEndfield-4.1.0.zip",
+      "sha256": "3541a9a0d4033d40bb858ce5de6c80207a91a4fcfb37b319e682c1aa8968d26d"
     },
     {
       "name": "junimo",
@@ -848,12 +859,12 @@
       "name": "Komari Orbit",
       "short": "Orbit",
       "description": "交互式 ASCII 地球与环形文字，按地区查看节点、网络与流量。",
-      "version": "1.4.4",
+      "version": "1.4.5",
       "author": "handsomezhuzhu",
       "url": "https://github.com/handsomezhuzhu/komari-theme-orbit",
       "preview": "https://komari-market.mikus.ink/resources/Orbit-preview.png",
-      "download": "https://komari-market.mikus.ink/resources/Orbit-1.4.4.zip",
-      "sha256": "b27add6f1c95f067388a1495d9ed4ff8509071adaf24a98009effd2ac89aa36a"
+      "download": "https://komari-market.mikus.ink/resources/Orbit-1.4.5.zip",
+      "sha256": "bdada4e65b6781f4aad55f37523d7da5e730bcb754638b8885358a8811236f4c"
     },
     {
       "name": "Pane",
@@ -1024,6 +1035,23 @@
       "preview": "https://komari-market.mikus.ink/resources/StatusWall-preview.png",
       "download": "https://komari-market.mikus.ink/resources/StatusWall-2.6.6.zip",
       "sha256": "983d6faee8595cbf35d758cca899a9b6141fdc936fc90cbac3c2a051aed31132"
+    },
+    {
+      "name": {
+        "zh-CN": "StickyNote 手写便利贴",
+        "en": "StickyNote"
+      },
+      "short": "StickyNote",
+      "description": {
+        "zh-CN": "手写便利贴 / 手账桌板风格的 Komari 探针主题：方格纸桌板、和纸胶带便利贴卡片、马克笔圆环仪表与手绘风延迟条，默认跟随系统明暗切换，含节点详情便签浮层。",
+        "en": "Handwritten sticky-note & sketchbook desk theme for Komari Monitor: grid-paper desk, washi-taped sticky-note cards, marker ring gauges and hand-drawn latency bars, follow-system light/dark mode, and a taped notebook detail sheet."
+      },
+      "version": "1.0.1",
+      "author": "httkkzxxx",
+      "url": "https://github.com/httkkzxxx/komari-theme-stickynote",
+      "preview": "https://komari-market.mikus.ink/resources/StickyNote-preview.png",
+      "download": "https://komari-market.mikus.ink/resources/StickyNote-1.0.1.zip",
+      "sha256": "234eeabea5e5529b2e357253f512bf2f70ad5526b795b8c004e6c66a5ad22d03"
     },
     {
       "name": "Timefall · 时间雨",
